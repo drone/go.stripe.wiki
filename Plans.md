@@ -2,7 +2,7 @@ A subscription plan contains the pricing information for different products and 
 
 ### The plan object
 
-Godoc:
+Godoc:<br/>
 http://go.pkgdoc.org/github.com/bradrydzewski/go.stripe#Plan
 
 Official Stripe Documentation:<br/>
