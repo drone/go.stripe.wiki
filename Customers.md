@@ -6,8 +6,6 @@ stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
 params := stripe.CustomerParams{
 	Email:  "george.costanza@mail.com",
 	Desc:   "short, bald",
-	Coupon: c1.Id,
-	Plan:   p1.Id,
 	Card:   &stripe.CardParams {
 		Name     : "George Costanza",
 		Number   : "4242424242424242",
@@ -27,8 +25,6 @@ stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
 params := stripe.CustomerParams{
 	Email:  "george.costanza@mail.com",
 	Desc:   "short, bald",
-	Coupon: c1.Id,
-	Plan:   p1.Id,
 	Token:  "tok_jOq0M8vJprCUUU",
 }
 
