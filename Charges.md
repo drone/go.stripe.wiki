@@ -81,7 +81,7 @@ charges, err := stripe.Charges.List()
 
 List a range of charges:
 ```go
-// get a list of 10 charges, starting at index 40
+// get a list of 10 charges, starting at index 30
 charges, err := stripe.Charges.ListN(10, 30)
 ```
 
