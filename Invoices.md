@@ -52,13 +52,11 @@ invoices, err := stripe.Invoices.ListN(10, 40)
 
 Returns Invoices for the specified customer:
 ```go
-// get a list of 10 invoices, starting at position 40 in the list of invoices
 invoices, err := stripe.Invoices.CustomerList("cus_Lt6VFhU30fptWh")
 ```
 
 Returns Invoices for the specified customer and the specified range:
 ```go
-// get a list of 10 invoices, starting at position 40 in the list of invoices
 invoices, err := stripe.Invoices.CustomerList("cus_Lt6VFhU30fptWh", 10, 40)
 ```
 
