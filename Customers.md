@@ -89,7 +89,7 @@ By default, `List()` will only return 10 results at a time. To cycle through all
 
 ```go
 // get a list of 10 customers, starting at position 40 in the list of customers
-customers, err := stripe.Customers.List(10, 40)
+customers, err := stripe.Customers.ListN(10, 40)
 ```
 
 Godoc:<br/>
