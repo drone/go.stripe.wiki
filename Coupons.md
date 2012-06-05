@@ -13,6 +13,8 @@ https://stripe.com/docs/api#coupon_object
 You can create coupons easily via the coupon management page of the Stripe dashboard. Coupon creation is also accessible via the API if you need to create coupons on the fly.
 
 ```go
+stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
+
 params := stripe.CouponParams{
 	Id:         "test coupon 1",
 	PercentOff: 5,
@@ -33,6 +35,8 @@ https://stripe.com/docs/api#create_coupon
 Retrieves the coupon with the given ID.
 
 ```go
+stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
+
 coupon, err := stripe.Coupons.Retrieve("JAVA-COUPON-0013fe18-a231-461f-b681-1b882e225fd7")
 ```
 
@@ -44,6 +48,8 @@ https://stripe.com/docs/api#retrieve_coupon
 You can delete coupons via the coupon management page of the Stripe dashboard. However, deleting a coupon does not affect any customers who have already applied the coupon; it means that new customers can't redeem the coupon. You can also delete coupons via the API.
 
 ```go
+stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
+
 _, err := stripe.Coupons.Delete("JAVA-COUPON-0013fe18-a231-461f-b681-1b882e225fd7")
 ```
 
@@ -55,6 +61,8 @@ https://stripe.com/docs/api#delete_coupon
 Returns a list of your coupons.
 
 ```go
+stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
+
 coupons, err := stripe.Coupons.List()
 ```
 
