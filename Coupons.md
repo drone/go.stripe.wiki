@@ -1,4 +1,4 @@
-# Create a coupon
+### Create a coupon
 
 ```go
 stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
