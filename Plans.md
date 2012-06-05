@@ -41,7 +41,7 @@ plan, err := stripe.Plans.Update("gold", "Super Insane Gold Plan")
 ```go
 stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
 
-_, err := stripe.Plans.Delete("gold") 
+plans, err := stripe.Plans.Delete("gold") 
 ```
 
 ### List all plans
@@ -49,12 +49,12 @@ _, err := stripe.Plans.Delete("gold")
 ```go
 stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
 
-_, err := stripe.Plans.List() 
+plans, err := stripe.Plans.List() 
 ```
 
 List a range of Plans:
 
 ```go
 // get a list of 10 plans, starting at position 40 in the list
-_, err := stripe.Plans.ListN(10, 40) 
+plans, err := stripe.Plans.ListN(10, 40) 
 ```
