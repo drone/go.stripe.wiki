@@ -2,10 +2,10 @@ Sometimes you want to add a charge or credit to a customer but only actually cha
 
 ### The invoice item object
 
-Godoc:
+Godoc:<br/>
 http://go.pkgdoc.org/github.com/bradrydzewski/go.stripe#InvoiceItem
 
-Official Stripe Documentation:
+Official Stripe Documentation:<br/>
 https://stripe.com/docs/api#invoiceitem_object
 
 ### Create a new invoice item
