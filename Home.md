@@ -12,7 +12,7 @@ And then include the package in your imports:
 
 ```go
 import (
-	"github.com/bradrydzewski/go.stripe"
+    "github.com/bradrydzewski/go.stripe"
 )
 ```
 
@@ -24,8 +24,7 @@ In order to use the `go.stripe` API you will need to create an account with stri
 stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
 ```
 
-Or you can specify your Secret Key in environment variable `STRIPE_API_KEY`, and
-then invoke the following function:
+Or you can specify your Secret Key in environment variable `STRIPE_API_KEY`, and then invoke the following function:
 
 ```go
 stripe.GetEnv()
@@ -33,5 +32,5 @@ stripe.GetEnv()
 
 ### REST APIs
 
-* [Customers](Customers)
-* [Charges](Charges)
+* [Customers](https://github.com/bradrydzewski/go.stripe/wiki/Customers)
+* [Charges](https://github.com/bradrydzewski/go.stripe/wiki/Charges)
