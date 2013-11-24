@@ -12,7 +12,7 @@ subscription, err := stripe.Subscriptions.Update("cus_Lt6VFhU30fptWh", &params)
 ```
 
 Full list of parameters for updating Subscriptions:<br/>
-http://go.pkgdoc.org/github.com/bradrydzewski/go.stripe#SubscriptionParams
+http://go.pkgdoc.org/github.com/drone/go.stripe#SubscriptionParams
 
 Official Stripe Documentation:<br/>
 https://stripe.com/docs/api#update_subscription
