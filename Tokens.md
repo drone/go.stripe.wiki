@@ -17,7 +17,7 @@ token, err := stripe.Tokens.Create(&params)
 ```
 
 Full list of parameters to Create a Token:<br/>
-http://go.pkgdoc.org/github.com/bradrydzewski/go.stripe#TokenClient.Create
+http://go.pkgdoc.org/github.com/drone/go.stripe#TokenClient.Create
 
 Official Stripe Documentation:<br/>
 https://stripe.com/docs/api#create_token
