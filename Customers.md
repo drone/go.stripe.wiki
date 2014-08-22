@@ -32,7 +32,7 @@ customer, err := stripe.Customers.Create(&params)
 ```
 
 List of parameters for Creating a Customer:<br/>
-http://go.pkgdoc.org/github.com/drone/go.stripe#CustomerParams
+http://godoc.org/github.com/drone/go.stripe#CustomerParams
 
 Official Stripe Documentation:<br/>
 https://stripe.com/docs/api#create_customer
