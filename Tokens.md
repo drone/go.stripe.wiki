@@ -4,7 +4,6 @@
 stripe.SetKey("vtUQeOtUnYr7PGCLQ96Ul4zqpDUO4sOE")
 
 params := stripe.TokenParams {
-	Currency: "usd",
 	Card: &stripe.CardParams {
 		Name     : "George Costanza",
 		Number   : "4242424242424242",
